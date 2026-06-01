@@ -1,0 +1,14 @@
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\bin\Debug\net10.0-windows\TranslateApp.WinForms.exe
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\bin\Debug\net10.0-windows\TranslateApp.WinForms.deps.json
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\bin\Debug\net10.0-windows\TranslateApp.WinForms.runtimeconfig.json
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\bin\Debug\net10.0-windows\TranslateApp.WinForms.dll
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\bin\Debug\net10.0-windows\TranslateApp.WinForms.pdb
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.AssemblyInfoInputs.cache
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.AssemblyInfo.cs
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.csproj.CoreCompileInputs.cache
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.dll
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\refint\TranslateApp.WinForms.dll
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.pdb
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\TranslateApp.WinForms.genruntimeconfig.cache
+C:\Repos\oop-projects\translate-app\TranslateApp.WinForms\obj\Debug\net10.0-windows\ref\TranslateApp.WinForms.dll
